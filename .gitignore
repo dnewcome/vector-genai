@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+outputs/
+pipelines/*/star-vector/
+pipelines/*/OmniSVG/
+pipelines/*/Chat2SVG/
+*.safetensors
+*.bin
+*.pt
+.uv-cache/
